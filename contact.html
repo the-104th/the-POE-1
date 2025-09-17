@@ -1,23 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <title>Ruby Pictuers</title>
-    <meta name="vewpoint" content="width=device-width,inital-scale=1">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Ruby Pictures</title>
+    <link rel="stylesheet" href="styles.css">
     <meta name="description" content="Ruby Pctuers - Professional and affordable photography services for everyone.">
   </head>
   <body>
     <header>
-      <h1>Ruby Pictures Contact</h1>
-      <nav class="nav">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="gallary.html">Galary</a></li>
-        <li><a href="services.html">services</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </nav>
+      <nav>
+        <div class="logo">Ruby Pictures</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
     </header>
-    <hr>
+
+    <section class="contact-content">
+      <h1>Get In Touch</h1>
+      <div class="contact-container">
+          <div class="contact-info">
+              <h2>Contact Information</h2>
+              <p><strong>Phone:</strong> (555) 123-4567</p>
+              <p><strong>Email:</strong> info@rubypictures.com</p>
+              <p><strong>Studio Address:</strong> 123 Memory Lane, Photo City, PC 12345</p>
+              <p><strong>Studio Hours:</strong></p>
+              <p>Monday - Friday: 9am - 6pm</p>
+              <p>Saturday: 10am - 4pm</p>
+              <p>Sunday: Closed</p>
+              
+              <div class="social-links">
+                  <h3>Follow Us</h3>
+                  <p>Instagram: @RubyPictures</p>
+                  <p>Facebook: /RubyPictures</p>
+              </div>
+          </div>
+          
+          <div class="contact-form">
+              <h2>Send Us a Message</h2>
+              <form id="contactForm">
+                  <div class="form-group">
+                      <label for="name">Name *</label>
+                      <input type="text" id="name" name="name" required>
+                  </div>
+                  
+                  <div class="form-group">
+                      <label for="email">Email *</label>
+                      <input type="email" id="email" name="email" required>
+                  </div>
+                  
+                  <div class="form-group">
+                      <label for="phone">Phone</label>
+                      <input type="tel" id="phone" name="phone">
+                  </div>
+                  
+                  <div class="form-group">
+                      <label for="service">Service Interest</label>
+                      <select id="service" name="service">
+                          <option value="">Select a service</option>
+                          <option value="family">Family Portraits</option>
+                          <option value="maternity">Maternity & Newborn</option>
+                          <option value="children">Children & Teens</option>
+                          <option value="events">Special Events</option>
+                          <option value="pet">Pet Portraits</option>
+                          <option value="mini">Mini Sessions</option>
+                      </select>
+                  </div>
+                  
+                  <div class="form-group">
+                      <label for="message">Message *</label>
+                      <textarea id="message" name="message" rows="5" required></textarea>
+                  </div>
+                  
+                  <button type="submit" class="btn">Send Message</button>
+              </form>
+          </div>
+      </div>
+  </section>
+
     <h2>Contact Us</h2>
     <p>ready to capture your moments? Get in touch with us today!</p>
     <form action="/send" method="post">
@@ -37,8 +102,9 @@
     <p>Email: <a href="mailto:Rubypictures@gmail.com">Rubypictures@gmail.com</a></p> 
     <p>Phone: 079 502 5865</p>
     <hr>
-    <footer>
-      <p>&copy; 2025 Ruby Pictures </p>
+     <footer>
+        <p>&copy; 2023 Ruby Pictures. All rights reserved.</p>
     </footer>
+
   </body>
 </html>
